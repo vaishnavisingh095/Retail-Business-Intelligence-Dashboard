@@ -20,7 +20,8 @@
 | **Project Type** | Business Intelligence & Customer Analytics |
 | **Dataset** | Sample Superstore |
 | **Time Period** | 2014 – 2017 |
-| **Records** | 9,994 Orders |
+| **Orders** | 5,009 distinct orders |
+| **Line items** | 9,994 rows |
 | **Customers** | 793 |
 | **Tools** | Python, Pandas, Matplotlib, Power BI, Jupyter Notebook, Git, GitHub |
 
